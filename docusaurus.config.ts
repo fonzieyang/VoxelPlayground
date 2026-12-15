@@ -112,7 +112,7 @@ const config: Config = {
       items: [
         {href: '/#home', label: 'Home', position: 'right'},
         {href: '/#about', label: 'About', position: 'right'},
-        {href: '/doc/documents/manual.html', label: 'Docs', position: 'right'},
+        {to: 'pathname:///doc/documents/manual.html', label: 'Docs', position: 'right', target: '_self'},
         {to: '/privacy', label: 'Privacy Policy', position: 'right'},
       ],
     },
@@ -128,7 +128,7 @@ const config: Config = {
           items: [
             {label: 'Home', to: '/#home'},
             {label: 'About', to: '/#about'},
-            {label: 'Modding Docs', href: '/doc/documents/manual.html'},
+            {label: 'Modding Docs', to: 'pathname:///doc/documents/manual.html', target: '_self'},
             {label: 'Steam', href: 'https://store.steampowered.com/app/4350620/Voxel_Playground/'},
             {label: 'Meta Quest', href: 'https://www.meta.com/experiences/voxel-playground/9926748747373800/'},
             {label: 'Privacy Policy', to: '/privacy'},
